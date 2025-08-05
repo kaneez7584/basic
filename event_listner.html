@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Courier New', Courier, monospace;
+ }
+         h2 {
+            text-transform: capitalize;
+        }
+        html, body {
+            height: 100%;
+            width: 100%;
+        }
+       
+        .main {
+             height: 100vh;
+             width: 100vw;
+             background-color: #999;
+             margin-top: 10px;
+             display: flex;
+             justify-content: center;
+             align-items: center;
+            
+
+            }
+            .main, h1 {
+                color: blue;
+                font-size: 10rem;
+                user-select: none;
+
+            }
+            #file {
+                display: none;
+            }
+            #btn {
+                padding: 12px;
+                background-color: rgb(75, 136, 75);
+                color: white;
+                border-radius: 30px;
+                font-size: 40px;
+            }
+            #btn:hover {
+                background-color: rgb(59, 173, 59);
+            }
+            form input {
+               
+                display: block;
+            }
+            form {
+                 margin: 30px;
+            }
+            .box {
+                height: 100px;
+                width: 100px;
+                background-color: red;
+            }
+            .a {
+                margin-top: 5%;
+                 height: 80%;
+                 width: 80%;
+                 background-color: red;
+            }
+             .b {
+                 height: 80%;
+                 width: 80%;
+                 background-color: green;
+            }
+             .c {
+                 height: 80%;
+                 width: 80%;
+                 background-color: black;
+            }
+        
+    </style>
+</head>
+<body>
+    <!-- click and double click event listner -->
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iure, facilis at voluptatibus voluptatem culpa sed tempore architecto officiis! A sapiente culpa cupiditate accusantium quos alias reiciendis nam ducimus ipsa at?</p>
+ 
+    <!-- input event listner -->
+    <input type="text" placeholder="Name">
+
+    <!-- change event listner -->
+     <h2>Device selection Area</h2>
+     <select>
+        <option selected disabled>Choose your device</option>
+        <option value="Oppo">Oppo</option>
+        <option value="samsung">Samsung</option>
+        <option value="Apple">Iphone</option>
+        <option value="Techno">Techno Camon 30</option>
+     </select>
+     <!-- keydown event listner -->
+     <div class ="main">
+        <h1>G</h1>
+</div>
+     
+
+
+
+
+<div class="main">
+    <input id="file" type="file">
+    <div id="btn">Upload File</div>
+</div>
+
+
+
+
+
+<form action="">
+    <input type="text" placeholder="Name">
+    <input type="text" name="" id="" placeholder="Age">
+    <input type="text" placeholder="email">
+    <input type="text" placeholder="upload photo">
+    <input type="submit" placeholder="submit">
+</form>
+
+
+
+<div class="box"></div>
+
+
+<!-- event capturing and event bubbling -->
+
+<div class="a">
+    <div class="b">
+        <div class="c">
+            <button>Click me</button>
+            
+        </div>
+    </div>
+</div>
+
+    <script src="event_listner.js"></script>
+</body>
+</html>

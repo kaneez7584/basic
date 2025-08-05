@@ -1,0 +1,69 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Quicksand", sans-serif;
+    background-color: #333333;
+    color: #fff;
+}
+section {
+    min-height: 100vh;
+    width: 100vw;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+
+}
+h1 {
+    font-size: 3rem;
+    margin-top: 2rem;
+
+}
+.faq {
+    max-width: 50%;
+    margin-top: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #fff;
+    cursor: pointer;
+}
+.question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.question h2 {
+    font-size: 1.8rem;
+}
+.answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 1.4s ease;
+}
+.answer p {
+    padding-top: 1rem;
+    line-height: 1.3;
+    font-size: 1.3rem;
+}
+.faq.active .answer {
+    /* max-height deny sy jitni phly hight occupy ki hui thi utni dubara kr ly ga. chahy 100px kren chahy 200 px ya chahy 300px, effect same rhy ga */
+    max-height: 100px; 
+    animation: fade 1s ease-in-out;
+}
+.faq.active svg {
+    transform: rotate(180deg);
+    transition: transform ease-in;
+}
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}

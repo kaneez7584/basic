@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card</title>
+  <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    form input {
+        display: block;
+    }
+    form {
+        margin: 30px;
+    }
+
+    .profile-card {
+      background-color: white;
+      width: 300px;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .profile-card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 3px solid #4a90e2;
+    }
+
+    .profile-card h2 {
+      margin: 10px 0 5px;
+      font-size: 22px;
+      color: #333;
+    }
+
+    .profile-card h4 {
+      margin: 0;
+      color: #777;
+      font-weight: normal;
+    }
+
+    .profile-card p {
+      margin-top: 15px;
+      color: #555;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+    <div id="main">
+<form action="">
+        <input type="text" placeholder="profile picture">
+        <input type="text" placeholder="Name">
+        <input type="text" placeholder="Occupation">
+        <input type="text" placeholder="info">
+        <input type="submit" placeholder="Submit">
+
+    </form>
+    </div>
+    
+
+  <script src="card_display_on_submitting_form.js"></script>
+
+</body>
+</html>
